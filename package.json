@@ -28,7 +28,7 @@
     "express": "^5.2.1",
     "express-validator": "^6.14.2",
     "jsonwebtoken": "^9.0.0",
-    "mongoose": "^8.24.10"
+    "mongoose": "^9.13.3"
   },
   "devDependencies": {
     "concurrently": "^5.0.2",
